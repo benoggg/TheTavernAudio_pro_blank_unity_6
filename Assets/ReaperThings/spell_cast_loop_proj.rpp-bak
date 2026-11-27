@@ -1,4 +1,4 @@
-<REAPER_PROJECT 0.1 "6.81/win64" 1795769742
+<REAPER_PROJECT 0.1 "6.81/win64" 1795773585
   <NOTES 0 2
   >
   RIPPLE 0
@@ -16,13 +16,13 @@
   TIMEMODE 1 5 -1 30 0 0 -1
   VIDEO_CONFIG 0 0 256
   PANMODE 3
-  CURSOR 0
-  ZOOM 100 0 0
-  VZOOMEX 6 0
+  CURSOR 39.62988662131448
+  ZOOM 12.85911208940569 170 0
+  VZOOMEX 17.74016953 0
   USE_REC_CFG 0
   RECMODE 1
   SMPTESYNC 0 30 100 40 1000 300 0 0 1 0 0
-  LOOP 0
+  LOOP 1
   LOOPGRAN 0 4
   RECORD_PATH "" ""
   <RECORD_CFG
@@ -60,8 +60,8 @@
   GLOBAL_AUTO -1
   TEMPO 120 4 4
   PLAYRATE 1 0 0.25 4
-  SELECTION 0 0
-  SELECTION2 0 0
+  SELECTION 16 85.5
+  SELECTION2 16 85.5
   MASTERAUTOMODE 0
   MASTERTRACKHEIGHT 0 0
   MASTERPEAKCOL 16576
@@ -90,5 +90,176 @@
     DEFSHAPE 1 -1 -1
   >
   <PROJBAY
+  >
+  <TRACK {E445A48A-0E5E-4443-9ECC-68570AB5E10A}
+    NAME Spell_video
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {E445A48A-0E5E-4443-9ECC-68570AB5E10A}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 57.1093125
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {E6C85ED4-A5B2-43EC-98F4-C77CDF2C6022}
+      IID 1
+      NAME Spell_video.mp4
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {E87EED24-0361-4733-B39E-13BDDC869F01}
+      <SOURCE VIDEO
+        FILE "C:\Users\ggoral\Videos\Nagrania ekranu\Spell_video.mp4"
+      >
+    >
+  >
+  <TRACK {5DECFC27-E8D5-427E-9571-530E10C03DE2}
+    NAME car_driving_on_gravel
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    VOLPAN 0.49866990604774 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {5DECFC27-E8D5-427E-9571-530E10C03DE2}
+    PERF 0
+    MIDIOUT -1
+    MAINSEND 1 0
+    <FXCHAIN
+      WNDRECT 506 376 716 474
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+      BYPASS 0 0 0
+      <JS loser/3BandEQ ""
+        -15 200 -11 2000 5 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+      >
+      FLOATPOS 0 0 0 0
+      FXID {611737B0-3931-4CF0-869C-D35333DB7C08}
+      WAK 0 0
+    >
+    <ITEM
+      POSITION 18
+      SNAPOFFS 0
+      LENGTH 33.5
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1.1 0.01 1.5 1 1 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {B48AC903-084C-4B2E-933D-C9AC21B8A3CE}
+      IID 2
+      NAME car_driving_on_gravel.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 13
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {9B30BD7C-0329-439B-8DE0-FEB014F34EAD}
+      <SOURCE MP3
+        FILE "car_driving_on_gravel.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 50
+      SNAPOFFS 0
+      LENGTH 35.5
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1.1 0.01 1.5 1 1 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {A1B51DBF-EE40-47B7-983C-32F04CEAFA6B}
+      IID 2
+      NAME car_driving_on_gravel.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 11
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {FC2C5A25-9570-44A5-B535-EB0284344ACA}
+      <SOURCE MP3
+        FILE "car_driving_on_gravel.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 128
+      SNAPOFFS 0
+      LENGTH 10.28497916666666
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {B1644122-781C-480D-90C3-EB8C5BDAA144}
+      IID 2
+      NAME car_driving_on_gravel.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 46.5
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {0EA96348-3399-494F-B657-F925F1539315}
+      <SOURCE MP3
+        FILE "car_driving_on_gravel.mp3" 1
+      >
+    >
+    <ITEM
+      POSITION 140
+      SNAPOFFS 0
+      LENGTH 11
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {A5AF3E33-1B80-4EE6-A407-3D5BA3A4435D}
+      IID 2
+      NAME car_driving_on_gravel.mp3
+      VOLPAN 1 0 1 -1
+      SOFFS 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {6A6A7FBB-0C0B-4A8B-940A-5D7A08C623D9}
+      <SOURCE MP3
+        FILE "car_driving_on_gravel.mp3" 1
+      >
+    >
   >
 >
