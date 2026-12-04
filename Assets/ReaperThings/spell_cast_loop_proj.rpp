@@ -1,4 +1,4 @@
-<REAPER_PROJECT 0.1 "6.81/win64" 1796370110
+<REAPER_PROJECT 0.1 "6.81/win64" 1796372838
   <NOTES 0 2
   >
   RIPPLE 0
@@ -16,7 +16,7 @@
   TIMEMODE 1 5 -1 30 0 0 -1
   VIDEO_CONFIG 0 0 256
   PANMODE 3
-  CURSOR 3.47098066568304
+  CURSOR 4.47370841354703
   ZOOM 103.71708594036703 0 0
   VZOOMEX 7.60814571 101
   USE_REC_CFG 0
@@ -277,7 +277,7 @@
       DOCKED 0
       BYPASS 0 0 0
       <JS loser/3BandEQ ""
-        -6 200 -10 2000 -3 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+        -6 200 -10 2000 -10 0 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
       >
       FLOATPOS 0 0 0 0
       FXID {611737B0-3931-4CF0-869C-D35333DB7C08}
@@ -352,23 +352,23 @@
     MIDIOUT -1
     MAINSEND 1 0
     <ITEM
-      POSITION 1.25
+      POSITION 1.51373323475621
       SNAPOFFS 0
-      LENGTH 2.93672377753938
+      LENGTH 2.67299054278316
       LOOP 1
       ALLTAKES 0
       FADEIN 1 0.01 0 1 0 0 0
       FADEOUT 1 0.01 0 1 0 0 0
       MUTE 0 0
       SEL 0
-      IGUID {B9A4940A-2762-4666-A5D9-CC9C2073EBDB}
+      IGUID {23FA747C-6819-46BA-9A4A-6FE0A597977F}
       IID 11
       NAME crack.wav
       VOLPAN 1 0 1 -1
-      SOFFS 1.7363160105656
+      SOFFS 2.00004924532182
       PLAYRATE 1 1 0 -1 0 0.0025
       CHANMODE 0
-      GUID {09049633-8BC9-4286-8776-75BFF6355AFE}
+      GUID {8E5F7A4C-762A-4742-9CAB-0BD0E706BA40}
       <SOURCE WAVE
         FILE "crack.wav"
       >
@@ -432,7 +432,7 @@
     ISBUS 0 0
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
-    SEL 0
+    SEL 1
     REC 0 0 1 0 0 0 0 0
     VU 2
     TRACKHEIGHT 0 0 0 0 0 0
@@ -544,7 +544,7 @@
     ISBUS 0 0
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
-    SEL 1
+    SEL 0
     REC 0 0 1 0 0 0 0 0
     VU 2
     TRACKHEIGHT 0 0 0 0 0 0
